@@ -1,1 +1,0 @@
-import{r as n,D as t,F as r}from"./main-B7WW4gES.js";function s(e){return window.addEventListener(r,e),window.addEventListener("storage",e),()=>{window.removeEventListener(r,e),window.removeEventListener("storage",e)}}function o(){return n.useSyncExternalStore(s,t,()=>"")}export{o as u};

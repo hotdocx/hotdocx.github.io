@@ -1,0 +1,1 @@
+import{j as o,a3 as t}from"./main-BhoCapDC.js";import{a}from"./LabPeople-DPjfFLFy.js";import"./ActivityEvents-9Bk3w6Ts.js";import"./useLabSession-DHvBz_gj.js";const p=()=>o.jsx(a,{handle:t.useLoaderData()});export{p as component};

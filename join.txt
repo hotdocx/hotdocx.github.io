@@ -14,7 +14,7 @@ running a local check. A maintainer must link your GitHub account before
 submissions can be credited to it.
 
   node obm.mjs tasks                          List current public work
-  node obm.mjs claim walking-end-four-loops    Lease this specific task
+  node obm.mjs claim TASK_ID                  Lease this specific task
   node obm.mjs next                           Lease the first available task
   node obm.mjs mine                           Read your current leases
   node obm.mjs beat LEASE_ID                   Extend a live lease
@@ -26,8 +26,8 @@ submissions can be credited to it.
 The lease includes the frozen target, its digest, the expected proof filename
 and the quoted credit. A heartbeat extends a lease by up to ten minutes from
 the time of the heartbeat, with a one-hour limit from acquisition. For the
-first task, copy the supplied target onto your machine and add one proof file
-at proofs/walking-end/four-loops.en in your branch. Follow the same declaration
+chosen task, copy the supplied target onto your machine and add one proof file
+at the expected path from the lease. Follow the same declaration
 name and exact proposition. The target proof must have no explicit axiom dependencies. Open a pull
 request to main from the GitHub account linked to your lab profile.
 

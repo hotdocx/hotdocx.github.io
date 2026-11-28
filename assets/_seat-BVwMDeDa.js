@@ -1,0 +1,1 @@
+import{j as t,aa as o}from"./main-BhoCapDC.js";import{e as s}from"./LabReference-B2ew_wtk.js";import"./LabActivity-Dt1iN8yv.js";import"./ActivityEvents-9Bk3w6Ts.js";import"./arrow-left-Cxko7QWK.js";const p=()=>t.jsx(s,{seat:o.useLoaderData(),mission:o.useSearch().mission});export{p as component};
