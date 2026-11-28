@@ -1,0 +1,1 @@
+import{a as o}from"./LabReference-D5GVsiwX.js";import"./main-B4m9OYQo.js";import"./LabActivity-Dik3Wl8U.js";import"./ActivityEvents-DHzGjvuc.js";import"./arrow-left-iv5LoNIQ.js";const n=o;export{n as component};

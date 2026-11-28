@@ -1,0 +1,1 @@
+import{i as a,j as o}from"./main-B4m9OYQo.js";import{A as e}from"./ArrowgramShareWorkspaceClient-D-AQJ_Ik.js";function s(){const{diagramId:r}=a.useParams();return o.jsx(e,{projectType:"diagram",projectId:r})}export{s as component};
