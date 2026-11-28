@@ -1,0 +1,34 @@
+{
+  "schema": "one-big-math.proof-receipt.v1",
+  "id": "walking-end-v1",
+  "missionSlug": "walking-end",
+  "verdict": "accepted",
+  "checkedAt": "2026-11-28T09:07:08.346Z",
+  "statement": {
+    "filename": "statement.en",
+    "sha256": "dd6bfd229ad392a5b8cc9d1d459bfd62d0a0da4cc24e5b24a8eecdcd4496095c"
+  },
+  "proof": {
+    "filename": "proof.en",
+    "sha256": "a7aa7edc259527cc0ba5eedcf014a750ae22c2399a2f83109773b7eb2e7e0f97"
+  },
+  "verifier": {
+    "name": "Endash",
+    "version": "0.1.0-exp.0",
+    "executable": {
+      "filename": "endash-cli.cjs",
+      "sha256": "24c7421232bae081ccf0586b84d4d739a2d2be11532255ed824d5bde0f291c88"
+    },
+    "library": {
+      "filename": "stdlib-core-snapshot.json",
+      "sha256": "2351435db2c87ceae575126f6a9ec216846ec0e8e5215eb6a423fc7efa5c2a37"
+    }
+  },
+  "policy": "exact-statement-no-axioms-v1",
+  "declarations": [
+    "OneBigMath.Demo.twoLoops",
+    "OneBigMath.Demo.endomorphisms",
+    "OneBigMath.Demo.imageOfGenerator",
+    "OneBigMath.Demo.generatorRefutation"
+  ]
+}

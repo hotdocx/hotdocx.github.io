@@ -1,0 +1,1 @@
+import{q as a,O as o,u as t,P as u,t as n}from"./main-B7WW4gES.js";import{g as s}from"./error-DIANrdIo.js";function d(r,e=!0){return a({...o(r),enabled:e&&!!r})}function m(){return t({mutationFn:r=>u({data:r}),onError:r=>{n.error("Failed to get upload URL",{description:s(r)})}})}function p(){return t({mutationFn:async r=>({success:!0})})}export{m as a,p as b,d as u};

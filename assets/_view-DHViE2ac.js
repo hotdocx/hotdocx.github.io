@@ -1,0 +1,1 @@
+import{a5 as t,j as n}from"./main-B7WW4gES.js";import{b as i}from"./LabActivity-Dxe_RdI-.js";import"./ActivityEvents-CDZY8pXJ.js";function g(){const a=t.useLoaderData(),e=t.useSearch(),{catalog:o}=t.useRouteContext(),s=t.useNavigate();return n.jsx(i,{view:a,catalog:o,search:e,change:r=>{s({params:{view:a},search:c=>({...c,...r}),replace:!0})}})}export{g as component};

@@ -1,0 +1,19 @@
+-- Fixed target declarations for the One Big Math WalkingEnd demonstration.
+-- The comparator elaborates this file separately from the candidate proof.
+import HoTT.Circle
+
+namespace OneBigMath.Demo
+
+axiom twoLoops :
+  WalkingEnd.encode (WalkingEnd.loop ∘ WalkingEnd.loop) = 2
+
+axiom endomorphisms :
+  Obj (Hom WalkingEnd WalkingEnd.base WalkingEnd.base) ≃ Nat
+
+axiom imageOfGenerator :
+  WalkingEnd.toCircleHom WalkingEnd.loop = Circle.loop
+
+axiom generatorRefutation :
+  ¬ IsIso WalkingEnd WalkingEnd.base WalkingEnd.base WalkingEnd.loop
+
+end OneBigMath.Demo
