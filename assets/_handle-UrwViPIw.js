@@ -1,0 +1,1 @@
+import{j as o,a5 as t}from"./main-BAetUU35.js";import{a}from"./LabPeople-D2h871fG.js";import"./ActivityEvents-sa6BCHT5.js";import"./useLabSession-qyHyqVNd.js";const p=()=>o.jsx(a,{handle:t.useLoaderData()});export{p as component};
