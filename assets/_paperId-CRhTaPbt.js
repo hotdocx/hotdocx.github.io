@@ -1,0 +1,1 @@
+import{f as e,j as o}from"./main-C8gMAft3.js";import{A as p}from"./ArrowgramShareWorkspaceClient-Bl1NNBj-.js";function s(){const{paperId:r}=e.useParams();return o.jsx(p,{projectType:"paper",projectId:r})}export{s as component};
