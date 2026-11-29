@@ -1,0 +1,1 @@
+import{h as a,j as o}from"./main-BMQ3A-3O.js";import{A as e}from"./ArrowgramShareWorkspaceClient-Ba1G4LXT.js";function s(){const{diagramId:r}=a.useParams();return o.jsx(e,{projectType:"diagram",projectId:r})}export{s as component};
