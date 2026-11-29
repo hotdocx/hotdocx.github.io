@@ -1,0 +1,1 @@
+import{j as r}from"./main-BZZudT5Y.js";import{A as e}from"./ArrowgramWorkspaceAppClient-DlbBrwwn.js";function n(){return r.jsx("div",{className:"h-screen w-screen overflow-hidden",children:r.jsx(e,{})})}export{n as component};

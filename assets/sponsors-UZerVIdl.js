@@ -1,0 +1,1 @@
+import{j as t,o}from"./main-BZZudT5Y.js";import{L as s}from"./LabSponsors-QSTadrCL.js";import"./LabSponsorLogos-BCejUmrM.js";import"./useLabSession-DXs5aGi0.js";const m=()=>t.jsx(s,{catalog:o.useRouteContext().catalog,search:o.useSearch()});export{m as component};
