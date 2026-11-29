@@ -1,0 +1,1 @@
+import{$ as e,j as r}from"./main-CYUDPZsL.js";import{L as s}from"./LabPeople-UBclY2W6.js";import"./ActivityEvents-Bo9csDfv.js";import"./useLabSession-DFxt4uyn.js";function u(){const t=e.useNavigate();return r.jsx(s,{catalog:e.useRouteContext().catalog,filters:e.useSearch(),change:o=>{t({search:a=>({...a,...o}),replace:!0})}})}export{u as component};
