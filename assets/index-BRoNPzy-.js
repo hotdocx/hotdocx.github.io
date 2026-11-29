@@ -1,0 +1,1 @@
+import{a0 as e,j as r}from"./main-CurninQi.js";import{L as s}from"./LabPeople-DvTt2wZL.js";import"./ActivityEvents-BfkuXQfo.js";import"./useLabSession-Dn33-CSJ.js";function u(){const t=e.useNavigate();return r.jsx(s,{catalog:e.useRouteContext().catalog,filters:e.useSearch(),change:a=>{t({search:o=>({...o,...a}),replace:!0})}})}export{u as component};

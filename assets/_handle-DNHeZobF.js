@@ -1,0 +1,1 @@
+import{j as o,a5 as t}from"./main-CurninQi.js";import{a}from"./LabPeople-DvTt2wZL.js";import"./ActivityEvents-BfkuXQfo.js";import"./useLabSession-Dn33-CSJ.js";const p=()=>o.jsx(a,{handle:t.useLoaderData()});export{p as component};
