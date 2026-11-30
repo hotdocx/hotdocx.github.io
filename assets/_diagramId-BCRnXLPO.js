@@ -1,0 +1,1 @@
+import{h as a,j as o}from"./main-Dx_TV4_z.js";import{A as e}from"./ArrowgramShareWorkspaceClient-q_xdAKDj.js";function s(){const{diagramId:r}=a.useParams();return o.jsx(e,{projectType:"diagram",projectId:r})}export{s as component};
