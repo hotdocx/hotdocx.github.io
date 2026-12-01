@@ -1,1 +1,0 @@
-import{j as r}from"./main-CYUDPZsL.js";import{A as e}from"./ArrowgramWorkspaceAppClient-B9YHz1a-.js";function o(){return r.jsx("div",{className:"min-h-screen w-full",children:r.jsx(e,{mode:"print-preview"})})}export{o as component};

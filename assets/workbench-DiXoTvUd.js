@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/LabWorkbench-KbZa99QR.js","assets/main-DT1-tDi-.js","assets/main-BbRHlHzI.css","assets/registry-SY80IQDh.js"])))=>i.map(i=>d[i]);
-import{j as e,r,m as s,_ as t}from"./main-DT1-tDi-.js";const a=r.lazy(()=>t(()=>import("./LabWorkbench-KbZa99QR.js"),__vite__mapDeps([0,1,2,3])).then(n=>({default:n.LabWorkbench})));function c(){return e.jsx(r.Suspense,{fallback:e.jsx("p",{children:"Opening the Endash workbench…"}),children:e.jsx(a,{search:s.useSearch()})})}export{c as component};

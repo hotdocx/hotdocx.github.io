@@ -1,6 +1,6 @@
 ISC License
 
-Copyright (c) 2026 emdash contributors
+Copyright (c) 2026 emdash and endash contributors (hotdocx)
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted, provided that the above
@@ -13,3 +13,11 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
 LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+Monograph Prose & Mathematical Expositions Notice:
+The three-volume monograph prose under `books/` (`vol0-foundations`,
+`vol1-higher-algebra`, and `vol2-algebraic-geometry`) is licensed under the
+Creative Commons Attribution-ShareAlike 3.0 Unported License (`CC-BY-SA-3.0`);
+see each volume's `LICENSE.md` and `CREDITS.md` for full provenance details.

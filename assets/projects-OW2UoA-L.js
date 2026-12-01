@@ -1,1 +1,0 @@
-import{j as o,o as r}from"./main-B-AeHdDh.js";import{L as t}from"./LabProjects-D-ePp-Yl.js";import"./registry-SY80IQDh.js";import"./useLabSession-BAsZsoT3.js";function p(){return o.jsx(t,{...r.useSearch()})}export{p as component};

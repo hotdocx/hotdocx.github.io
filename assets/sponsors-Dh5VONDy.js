@@ -1,1 +1,0 @@
-import{j as t,m as o}from"./main-BhoCapDC.js";import{L as s}from"./LabSponsors-D13MmYwP.js";import"./LabSponsorLogos-B8Hgn5fE.js";import"./useLabSession-DHvBz_gj.js";const p=()=>t.jsx(s,{catalog:o.useRouteContext().catalog,search:o.useSearch()});export{p as component};

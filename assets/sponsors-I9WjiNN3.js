@@ -1,1 +1,0 @@
-import{j as t,m as o}from"./main-BAetUU35.js";import{L as r}from"./LabSponsors-F3rd3XFv.js";import"./LabGithubSponsors-B6dCKq5P.js";import"./GithubDeviceApproval-Cu_pK2mx.js";import"./useLabSession-qyHyqVNd.js";import"./LabSponsorLogos-BvilUIgt.js";const n=()=>t.jsx(r,{catalog:o.useRouteContext().catalog,search:o.useSearch()});export{n as component};

@@ -1,1 +1,0 @@
-import{j as o,x as t}from"./main-Dx_TV4_z.js";import{L as a}from"./LabLibrary-CWUuS6DW.js";import"./useLabInteractive-BHnTrnhh.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};

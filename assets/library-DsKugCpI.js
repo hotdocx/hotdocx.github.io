@@ -1,1 +1,0 @@
-import{j as o,o as t}from"./main-CurninQi.js";import{L as a}from"./LabLibrary-DKq8X7_f.js";import"./useLabInteractive-BRqFas-_.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};

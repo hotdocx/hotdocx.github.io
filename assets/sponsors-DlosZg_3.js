@@ -1,1 +1,0 @@
-import{j as t,m as o}from"./main-CurninQi.js";import{L as r}from"./LabSponsors-D989K2Ev.js";import"./LabGithubSponsors-CfQ8YhGx.js";import"./GithubDeviceApproval-atrytAe5.js";import"./useLabSession-Dn33-CSJ.js";import"./LabSponsorLogos-DcrHSEi2.js";const n=()=>t.jsx(r,{catalog:o.useRouteContext().catalog,search:o.useSearch()});export{n as component};

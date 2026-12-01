@@ -1,1 +1,0 @@
-import{j as o,p as t}from"./main-DQ-XPu45.js";import{L as a}from"./LabLibrary-BUFDWY_h.js";import"./useLabInteractive-DlYrcsQb.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};

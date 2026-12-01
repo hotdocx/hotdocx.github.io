@@ -1,1 +1,0 @@
-import{j as o,L as n}from"./main-CYUDPZsL.js";const e=()=>o.jsxs("article",{className:"obm-document",children:[o.jsx("h1",{children:"Lab record unavailable"}),o.jsx(n,{className:"obm-text-link",to:"/lab",children:"Return to One Big Math"})]});export{e as notFoundComponent};

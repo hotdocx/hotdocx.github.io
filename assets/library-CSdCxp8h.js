@@ -1,1 +1,0 @@
-import{j as o,o as t}from"./main-BAetUU35.js";import{L as a}from"./LabLibrary-18xXIPO8.js";import"./useLabInteractive-j90Jzvn5.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};

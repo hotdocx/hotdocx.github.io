@@ -1,1 +1,0 @@
-import{j as r}from"./main-CjHMpiph.js";import{A as e}from"./ArrowgramWorkspaceAppClient-C06lHlan.js";function o(){return r.jsx("div",{className:"min-h-screen w-full",children:r.jsx(e,{mode:"print-preview"})})}export{o as component};

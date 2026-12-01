@@ -1,1 +1,0 @@
-import{$ as e,j as r}from"./main-BhoCapDC.js";import{L as s}from"./LabPeople-DPjfFLFy.js";import"./ActivityEvents-9Bk3w6Ts.js";import"./useLabSession-DHvBz_gj.js";function u(){const t=e.useNavigate();return r.jsx(s,{catalog:e.useRouteContext().catalog,filters:e.useSearch(),change:o=>{t({search:a=>({...a,...o}),replace:!0})}})}export{u as component};

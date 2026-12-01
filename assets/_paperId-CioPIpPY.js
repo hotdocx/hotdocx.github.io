@@ -1,1 +1,0 @@
-import{h as e,j as o}from"./main-D3BKLkAs.js";import{A as p}from"./ArrowgramShareWorkspaceClient-BpKWIA0p.js";function s(){const{paperId:r}=e.useParams();return o.jsx(p,{projectType:"paper",projectId:r})}export{s as component};

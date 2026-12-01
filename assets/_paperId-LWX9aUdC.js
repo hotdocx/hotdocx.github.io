@@ -1,1 +1,0 @@
-import{f as e,j as o}from"./main-B-AeHdDh.js";import{A as p}from"./ArrowgramShareWorkspaceClient-DMOSMgIb.js";function s(){const{paperId:r}=e.useParams();return o.jsx(p,{projectType:"paper",projectId:r})}export{s as component};

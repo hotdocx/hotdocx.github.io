@@ -1,1 +1,0 @@
-import{j as t,ac as o}from"./main-BMQ3A-3O.js";import{P as r}from"./PaperWorkshop-YnzAPhDM.js";import"./paper-queries-ZNxPU-Ol.js";import"./useLabSession-k_iD0COY.js";import"./book-open-CGjqYEfD.js";import"./plus-DcyWqAw_.js";function u(){return t.jsx(r,{catalog:o.useRouteContext().catalog,slug:o.useSearch().work})}export{u as component};

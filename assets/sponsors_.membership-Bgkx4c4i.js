@@ -1,1 +1,0 @@
-import{j as t,a4 as o}from"./main-CurninQi.js";import{a}from"./LabGithubSponsors-CfQ8YhGx.js";import"./GithubDeviceApproval-atrytAe5.js";import"./useLabSession-Dn33-CSJ.js";function i(){return t.jsx(a,{catalog:o.useRouteContext().catalog})}export{i as component};

@@ -1,1 +1,0 @@
-import{j as r}from"./main-CurninQi.js";import{A as e}from"./ArrowgramWorkspaceAppClient-BpWoxMHU.js";function n(){return r.jsx("div",{className:"h-screen w-screen overflow-hidden",children:r.jsx(e,{})})}export{n as component};

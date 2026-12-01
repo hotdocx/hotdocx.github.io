@@ -1,1 +1,0 @@
-import{j as t,n as o}from"./main-Dx_TV4_z.js";import{L as r}from"./LabSponsors-CyyIF-Z_.js";import"./LabGithubSponsors-BnBVsAZS.js";import"./GithubDeviceApproval-_O1_huNq.js";import"./useLabSession-DMMl6xv_.js";import"./LabSponsorLogos-DCB1SrMn.js";const i=()=>t.jsx(r,{catalog:o.useRouteContext().catalog,search:o.useSearch()});export{i as component};

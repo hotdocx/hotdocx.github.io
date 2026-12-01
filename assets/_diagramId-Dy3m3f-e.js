@@ -1,1 +1,0 @@
-import{h as a,j as o}from"./main-CWn-ZH1T.js";import{A as e}from"./ArrowgramShareWorkspaceClient-C1QfT_72.js";function s(){const{diagramId:r}=a.useParams();return o.jsx(e,{projectType:"diagram",projectId:r})}export{s as component};

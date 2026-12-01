@@ -1,1 +1,0 @@
-import{j as o,q as t}from"./main-CjHMpiph.js";import{L as a}from"./LabLibrary-coDah-1S.js";import"./useLabInteractive-DhyKvCvB.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};

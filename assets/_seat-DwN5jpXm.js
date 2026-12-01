@@ -1,1 +1,0 @@
-import{j as t,ac as o}from"./main-BZZudT5Y.js";import{e as s}from"./LabReference-Brd934rc.js";import"./LabActivity-OJt6GUAv.js";import"./ActivityEvents-CCEgw1UO.js";import"./search-Cu2qMh0v.js";import"./plus-DgPmcrln.js";import"./arrow-left-uHzUu7PT.js";const c=()=>t.jsx(s,{seat:o.useLoaderData(),mission:o.useSearch().mission});export{c as component};
