@@ -1,0 +1,1 @@
+import{j as o,q as t}from"./main-C_VT8Koo.js";import{L as a}from"./LabLibrary-CMby7_lO.js";import"./useLabInteractive-D5DKgDDd.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};
