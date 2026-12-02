@@ -1,0 +1,1 @@
+import{h as a,j as o}from"./main-BUMHOVji.js";import{A as e}from"./ArrowgramShareWorkspaceClient-yms2TgnF.js";function s(){const{diagramId:r}=a.useParams();return o.jsx(e,{projectType:"diagram",projectId:r})}export{s as component};
