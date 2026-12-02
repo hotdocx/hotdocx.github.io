@@ -1,0 +1,1 @@
+import{j as t,af as o}from"./main-4awzdflh.js";import{a}from"./LabGithubSponsors-DUmDGuey.js";import"./GithubDeviceApproval-UkdXa44H.js";import"./useLabSession-IPv4pNNo.js";function i(){return t.jsx(a,{catalog:o.useRouteContext().catalog})}export{i as component};

@@ -1,0 +1,9 @@
+{
+  "package": "hyperframes",
+  "version": "0.8.110",
+  "source": "dist/hyperframes-player.global.js",
+  "sha256": "7e1fe1f0f67336d412c6e4059d70403388d17724f07bf343d0f7e706d6b11d21",
+  "sourceRepository": "https://github.com/heygen-com/hyperframes",
+  "license": "Apache-2.0",
+  "purpose": "App-controlled parent player; never load the uploaded bundle player in the authenticated parent."
+}
