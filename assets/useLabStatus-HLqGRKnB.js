@@ -1,0 +1,1 @@
+import{e as t,C as e,D as s}from"./main-BMBukp54.js";function u(){return t({queryKey:["one-big-math","status"],queryFn:async({signal:a})=>e.parse(await s("status",{signal:AbortSignal.any([a,AbortSignal.timeout(4e3)])})),retry:!1,refetchInterval:15e3})}export{u};
