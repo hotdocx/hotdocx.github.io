@@ -1,0 +1,1 @@
+import{j as o,q as t}from"./main-ZNvHirjV.js";import{L as a}from"./LabLibrary-DAX15F7a.js";import"./useLabInteractive-7OajXlhW.js";function m(){return o.jsx(a,{catalog:t.useRouteContext().catalog})}export{m as component};
